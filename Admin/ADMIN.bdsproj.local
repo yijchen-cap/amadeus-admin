@@ -1,0 +1,60 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<Transactions>
+    <Transaction>2010/09/27 15:11:31.602.pas,C:\Proyectos\SGISavia\Fuentes 2005\Admin\Unit1.pas=C:\Proyectos\SGISavia\Fuentes 2005\Admin\uCambiarPrioridad.pas</Transaction>
+    <Transaction>2010/09/27 15:11:31.633.dfm,C:\Proyectos\SGISavia\Fuentes 2005\Admin\Unit1.dfm=C:\Proyectos\SGISavia\Fuentes 2005\Admin\uCambiarPrioridad.dfm</Transaction>
+    <Transaction>2010/11/11 09:41:36.946.pas,C:\Proyectos\SGISavia\Fuentes 2005\Admin\Unit1.pas=C:\Proyectos\SGISavia\Fuentes 2005\Admin\uExcel.pas</Transaction>
+    <Transaction>2010/11/11 12:36:38.443.pas,C:\Proyectos\SGISavia\Fuentes 2005\Admin\uExcel.pas=C:\Proyectos\SGISavia\Fuentes 2005\Admin\uExcelFact.pas</Transaction>
+    <Transaction>2012/07/04 15:06:04.397.pas,C:\PROYECTOS\SGISavia\Fuentes 2005\Admin\Unit1.pas=C:\PROYECTOS\SGISavia\Fuentes 2005\Admin\uprf.pas</Transaction>
+    <Transaction>2012/07/04 15:40:52.524.pas,C:\PROYECTOS\SGISavia\Fuentes 2005\Admin\uprf.pas=</Transaction>
+    <Transaction>2012/08/23 09:03:32.354.pas,C:\PROYECTOS\SGISavia\Fuentes 2005\Admin\Unit1.pas=C:\PROYECTOS\SGISavia\Fuentes 2005\Admin\uOLook.pas</Transaction>
+    <Transaction>2012/08/23 09:03:32.354.dfm,C:\PROYECTOS\SGISavia\Fuentes 2005\Admin\Unit1.dfm=C:\PROYECTOS\SGISavia\Fuentes 2005\Admin\uOLook.dfm</Transaction>
+    <Transaction>2012/08/23 12:21:15.114.pas,C:\PROYECTOS\SGISavia\Fuentes 2005\Admin\Unit1.pas=C:\PROYECTOS\SGISavia\Fuentes 2005\Admin\uOL3.pas</Transaction>
+    <Transaction>2012/08/24 10:27:17.384.pas,C:\PROYECTOS\SGISavia\Fuentes 2005\Admin\uOL3.pas=</Transaction>
+    <Transaction>2012/08/24 10:37:51.942.pas,C:\PROYECTOS\SGISavia\Fuentes 2005\Admin\uOL3.pas=C:\PROYECTOS\SGISavia\Fuentes 2005\Admin\FileDrop.pas</Transaction>
+    <Transaction>2012/08/24 15:36:51.355.pas,C:\PROYECTOS\SGISavia\Fuentes 2005\Admin\Unit1.pas=C:\PROYECTOS\SGISavia\Fuentes 2005\Admin\UDrop.pas</Transaction>
+    <Transaction>2012/08/24 15:36:51.355.dfm,C:\PROYECTOS\SGISavia\Fuentes 2005\Admin\Unit1.dfm=C:\PROYECTOS\SGISavia\Fuentes 2005\Admin\UDrop.dfm</Transaction>
+    <Transaction>2012/08/24 15:39:45.375.pas,C:\PROYECTOS\SGISavia\Fuentes 2005\Admin\UDrop.pas=</Transaction>
+    <Transaction>2012/08/24 15:39:45.375.dfm,C:\PROYECTOS\SGISavia\Fuentes 2005\Admin\UDrop.dfm=</Transaction>
+    <Transaction>2012/08/24 15:39:53.172.pas,C:\PROYECTOS\SGISavia\Fuentes 2005\Admin\FileDrop.pas=</Transaction>
+    <Transaction>2012/08/24 15:40:54.861.pas,C:\PROYECTOS\SGISavia\Fuentes 2005\Admin\UDrop.pas=</Transaction>
+    <Transaction>2012/08/24 15:40:54.861.dfm,C:\PROYECTOS\SGISavia\Fuentes 2005\Admin\UDrop.dfm=</Transaction>
+    <Transaction>2012/08/24 15:44:08.241.pas,C:\PROYECTOS\SGISavia\Fuentes 2005\Admin\uOLook.pas=</Transaction>
+    <Transaction>2012/08/24 15:44:08.241.dfm,C:\PROYECTOS\SGISavia\Fuentes 2005\Admin\uOLook.dfm=</Transaction>
+    <Transaction>2012/08/28 10:08:41.290.pas,C:\Documents and Settings\jsilva\Escritorio\article-11-demo\FmMain.pas=</Transaction>
+    <Transaction>2012/08/28 10:08:41.290.dfm,C:\Documents and Settings\jsilva\Escritorio\article-11-demo\FmMain.dfm=</Transaction>
+    <Transaction>2012/08/28 10:08:47.399.pas,C:\Documents and Settings\jsilva\Escritorio\article-11-demo\UFileCatcher.pas=</Transaction>
+    <Transaction>2012/08/29 15:07:00.699.pas,C:\PROYECTOS\SGISavia\Fuentes 2005\Admin\UDrop.pas=</Transaction>
+    <Transaction>2012/08/29 15:07:00.699.dfm,C:\PROYECTOS\SGISavia\Fuentes 2005\Admin\UDrop.dfm=</Transaction>
+    <Transaction>2012/08/29 15:07:05.808.pas,C:\PROYECTOS\SGISavia\Fuentes 2005\Admin\uOLook.pas=</Transaction>
+    <Transaction>2012/08/29 15:07:05.808.dfm,C:\PROYECTOS\SGISavia\Fuentes 2005\Admin\uOLook.dfm=</Transaction>
+    <Transaction>2012/08/29 15:32:47.747.pas,C:\PROYECTOS\SGISavia\Fuentes 2005\Admin\Unit1.pas=C:\PROYECTOS\SGISavia\Fuentes 2005\Admin\uFinal.pas</Transaction>
+    <Transaction>2012/08/29 15:32:47.747.dfm,C:\PROYECTOS\SGISavia\Fuentes 2005\Admin\Unit1.dfm=C:\PROYECTOS\SGISavia\Fuentes 2005\Admin\uFinal.dfm</Transaction>
+    <Transaction>2012/08/29 15:50:06.178.pas,C:\Documents and Settings\jsilva\Escritorio\DragDrop\Source\DragDrop.pas=</Transaction>
+    <Transaction>2012/08/30 13:48:44.600.pas,C:\PROYECTOS\SGISavia\Fuentes 2005\Admin\Unit1.pas=C:\PROYECTOS\SGISavia\Fuentes 2005\Units\CopyPaste.pas</Transaction>
+    <Transaction>2012/08/30 14:07:54.350.pas,C:\Documents and Settings\jsilva\Escritorio\article-11-demo\UFileCatcher.pas=</Transaction>
+    <Transaction>2012/08/31 09:53:29.993.pas,C:\PROYECTOS\SGISavia\Fuentes 2005\Admin\uFinal.pas=</Transaction>
+    <Transaction>2012/08/31 09:53:29.993.dfm,C:\PROYECTOS\SGISavia\Fuentes 2005\Admin\uFinal.dfm=</Transaction>
+    <Transaction>2012/08/31 10:27:38.065.pas,C:\PROYECTOS\SGISavia\Fuentes 2005\MAPI\imessage.pas=</Transaction>
+    <Transaction>2012/08/31 10:32:43.927.pas,C:\PROYECTOS\SGISavia\Fuentes 2005\MAPI\mapiguid.pas=</Transaction>
+    <Transaction>2012/08/31 10:32:50.989.pas,C:\PROYECTOS\SGISavia\Fuentes 2005\MAPI\MapiTags.pas=</Transaction>
+    <Transaction>2012/08/31 10:33:03.379.pas,C:\PROYECTOS\SGISavia\Fuentes 2005\MAPI\MAPIUtil.pas=</Transaction>
+    <Transaction>2012/08/31 10:33:09.754.pas,C:\PROYECTOS\SGISavia\Fuentes 2005\MAPI\mapix.pas=</Transaction>
+    <Transaction>2012/08/31 10:33:16.801.pas,C:\PROYECTOS\SGISavia\Fuentes 2005\MAPI\tnef.pas=</Transaction>
+    <Transaction>2012/08/31 10:36:18.621.pas,C:\PROYECTOS\SGISavia\Fuentes 2005\MAPI\mapidefs.pas=</Transaction>
+    <Transaction>2012/08/31 10:37:43.183.pas,C:\PROYECTOS\SGISavia\Fuentes 2005\Admin\uFinal.pas=</Transaction>
+    <Transaction>2012/08/31 10:37:43.183.dfm,C:\PROYECTOS\SGISavia\Fuentes 2005\Admin\uFinal.dfm=</Transaction>
+    <Transaction>2012/08/31 14:16:18.879.pas,C:\PROYECTOS\SGISavia\Fuentes 2005\bin\dragdrop\DragDrop.pas=</Transaction>
+    <Transaction>2012/08/31 14:16:23.160.pas,C:\PROYECTOS\SGISavia\Fuentes 2005\bin\dragdrop\DragDropFile.pas=</Transaction>
+    <Transaction>2012/08/31 14:16:26.395.pas,C:\PROYECTOS\SGISavia\Fuentes 2005\bin\dragdrop\DropTarget.pas=</Transaction>
+    <Transaction>2012/09/17 17:10:39.048.pas,C:\PROYECTOS\SGISavia\Fuentes 2005\Admin\uFinal.pas=</Transaction>
+    <Transaction>2012/09/17 17:10:39.079.dfm,C:\PROYECTOS\SGISavia\Fuentes 2005\Admin\uFinal.dfm=</Transaction>
+    <Transaction>2012/09/25 08:35:17.197.pas,C:\PROYECTOS\SGISavia\Fuentes 2005\Units\srvDocuware_test.pas=</Transaction>
+    <Transaction>2013/12/03 12:35:36.678.pas,C:\PROYECTOS\SGISavia\Fuentes 2005\Admin\Unit1.pas=C:\PROYECTOS\SGISavia\Fuentes 2005\Admin\Asexor.pas</Transaction>
+    <Transaction>2013/12/03 12:35:36.678.dfm,C:\PROYECTOS\SGISavia\Fuentes 2005\Admin\Unit1.dfm=C:\PROYECTOS\SGISavia\Fuentes 2005\Admin\Asexor.dfm</Transaction>
+    <Transaction>2013/12/05 16:16:04.617.pas,C:\PROYECTOS\SGISavia\Fuentes 2005\Admin\Unit1.pas=C:\PROYECTOS\SGISavia\Fuentes 2005\Admin\uwsGeneralExtranet.pas</Transaction>
+    <Transaction>2013/12/05 16:57:02.586.pas,C:\PROYECTOS\SGISavia\Fuentes 2005\Admin\General.pas=</Transaction>
+    <Transaction>2013/12/05 16:57:09.305.pas,C:\PROYECTOS\SGISavia\Fuentes 2005\Admin\General1.pas=C:\PROYECTOS\SGISavia\Fuentes 2005\Admin\General.pas</Transaction>
+    <Transaction>2013/12/05 17:11:36.039.pas,C:\PROYECTOS\SGISavia\Fuentes 2005\Admin\General.pas=</Transaction>
+  </Transactions>
+</BorlandProject>
